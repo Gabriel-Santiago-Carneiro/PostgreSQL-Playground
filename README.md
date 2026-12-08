@@ -85,51 +85,6 @@ Ctrl + B	Mostrar ou ocultar o navegador do banco
 Alt + Shift + L	Alternar tema claro/escuro
 Esc	Fechar menus e janelinhas
 
-🗂️ Estrutura do projeto
-
-O código é separado em camadas. Todos os arquivos de js/ são scripts comuns (sem import/export) que compartilham o escopo global.
-
-.
-├── index.html                 Marcação da página (carrega css/ e js/)
-├── .nojekyll                  Faz o GitHub Pages servir os arquivos como estão
-├── README.md
-├── css/                       Estilos, na ordem de cascata
-│   ├── base.css               Tema claro/escuro, painéis, botões e abas
-│   ├── editor.css             Estrutura do banco e editor SQL
-│   ├── er-diagram.css         Diagrama ER
-│   ├── import-export.css      Importação, exportação e progresso
-│   ├── query-tabs.css         Abas de consulta
-│   ├── results.css            Resultados, paginação e gráficos
-│   ├── layout.css             Layout com painel lateral
-│   ├── ddl-terminal.css       Terminal DDL
-│   ├── workbench-look.css     Visual estilo DBeaver
-│   ├── mobile.css             Recursos avançados e mobile
-│   ├── workbench.css          Organização geral do Workbench
-│   ├── menubar.css            Menu principal e estados de foco
-│   ├── editor-toolbar.css     Barra lateral do editor
-│   ├── dialogs.css            Janelas de confirmação e atalhos
-│   └── overrides.css          Ajustes finais
-└── js/
-    ├── core/                  CORE      · estado global, utilitários, tema inicial
-    ├── data/                  DADOS     · scripts de exemplo e guias de comandos
-    ├── sql/                   SQL       · formatador, destaque de sintaxe, autocompletar
-    ├── db/                    DADOS     · motor PGlite, importadores, exportação, metadados, execução
-    ├── services/              SERVIÇOS  · conversão CSV/JSON, transações, gerador de DDL
-    ├── ui/                    UI        · abas, resultados, gráfico, diagrama ER, menus, diálogos
-    └── app/                   APP       · inicialização, aviso de banco em memória, estado da conexão
-
-⚠️ A ordem das tags <script> no index.html importa. Cada arquivo usa funções e variáveis dos anteriores. Ao adicionar um arquivo novo, mantenha a ordem: core → data → sql → db → ui/services → app.
-
-💻 Executar localmente
-
-Não há dependências nem etapa de build. Sirva a pasta com qualquer servidor estático:
-
-python3 -m http.server 8000
-
-Depois abra http://localhost:8000.
-
-Abrir o index.html com duplo clique (file://) pode falhar, porque o navegador bloqueia o carregamento de módulos e arquivos relacionados. Use um servidor local.
-
 🧩 Dependências externas
 
 Carregadas por CDN quando necessário. Por isso o site precisa de internet:
