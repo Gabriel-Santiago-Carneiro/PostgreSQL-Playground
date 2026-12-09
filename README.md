@@ -136,17 +136,6 @@ O código é separado em camadas. Todos os arquivos de `js/` são scripts comuns
 
 > ⚠️ A ordem das tags `<script>` no `index.html` importa. Cada arquivo usa funções e variáveis dos anteriores. Ao adicionar um arquivo novo, mantenha a ordem em que os scripts já aparecem e coloque o novo no ponto certo.
 
-Com Git:
-
-```bash
-git init
-git add .
-git commit -m "PostgreSQL Playground"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-git push -u origin main
-```
-
 ## 🧩 Dependências externas
 
 Carregadas por CDN quando necessário. Por isso o site precisa de internet:
