@@ -147,18 +147,6 @@ git remote add origin https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
 git push -u origin main
 ```
 
-## 💻 Executar localmente
-
-Não há dependências nem etapa de build. Sirva a pasta com qualquer servidor estático:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois abra http://localhost:8000.
-
-Abrir o `index.html` com duplo clique (`file://`) pode falhar, porque o navegador restringe o carregamento de recursos externos. Use um servidor local.
-
 ## 🧩 Dependências externas
 
 Carregadas por CDN quando necessário. Por isso o site precisa de internet:
@@ -175,16 +163,3 @@ Carregadas por CDN quando necessário. Por isso o site precisa de internet:
 - Bancos muito grandes dependem da memória do dispositivo.
 - É um ambiente de estudo e testes, não um substituto para um servidor PostgreSQL em produção.
 - Comandos que dependem do servidor, como `CREATE DATABASE`, `DROP DATABASE` e papéis (roles), são ignorados na importação.
-
-## 🤝 Contribuindo
-
-Sugestões e correções são bem-vindas:
-
-1. Faça um fork do repositório.
-2. Crie uma branch: `git checkout -b minha-melhoria`.
-3. Faça o commit e envie: `git push origin minha-melhoria`.
-4. Abra um Pull Request descrevendo a mudança.
-
-## 📄 Licença
-
-Defina aqui a licença do projeto (por exemplo, MIT). Se ainda não escolheu, veja [choosealicense.com](https://choosealicense.com).
