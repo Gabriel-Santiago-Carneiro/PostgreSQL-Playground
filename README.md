@@ -136,22 +136,6 @@ O código é separado em camadas. Todos os arquivos de `js/` são scripts comuns
 
 > ⚠️ A ordem das tags `<script>` no `index.html` importa. Cada arquivo usa funções e variáveis dos anteriores. Ao adicionar um arquivo novo, mantenha a ordem em que os scripts já aparecem e coloque o novo no ponto certo.
 
-## 🚀 Como publicar no GitHub Pages
-
-O GitHub Pages gratuito só funciona em repositórios **públicos**.
-
-1. Crie um repositório no GitHub e deixe-o público.
-2. Envie o conteúdo do projeto para a raiz do repositório (`index.html` ao lado de `css/` e `js/`).
-3. Vá em **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**, branch `main` e pasta `/ (root)`.
-5. Salve e aguarde de 1 a 2 minutos. O site ficará em:
-
-   `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
-
-Se os arquivos estiverem dentro de uma subpasta (por exemplo, `postgresql-playground/`), o endereço termina com o nome dessa pasta:
-
-`https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/postgresql-playground/`
-
 Com Git:
 
 ```bash
