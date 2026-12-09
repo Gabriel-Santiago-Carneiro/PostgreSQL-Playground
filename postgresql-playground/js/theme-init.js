@@ -1,1 +1,0 @@
-try{document.documentElement.dataset.theme=localStorage.getItem("pgplayground.theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){document.documentElement.dataset.theme="dark"}
