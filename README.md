@@ -4,7 +4,7 @@ Ambiente para praticar SQL com um PostgreSQL real rodando direto no navegador, v
 
 A interface é inspirada em clientes como o DBeaver, com navegador de objetos, abas de scripts, diagrama ER e visualizador de dados.
 
-**Demonstração:** https://gabriel-santiago-carneiro.github.io/PostgreSQL-Playground/
+**Demonstração:** https://projetossantiago.github.io/PostgreSQL-Playground/
 
 ## ✨ Funcionalidades
 
